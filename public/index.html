@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tải video Douyin/TikTok</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <main class="shell">
+      <section class="panel">
+        <div class="heading">
+          <div class="badge">Douyin / TikTok</div>
+          <h1>Tải video không watermark</h1>
+          <p>Dán link hoặc nguyên đoạn chia sẻ, web sẽ tự tách link và tải file MP4.</p>
+        </div>
+
+        <form id="downloadForm" class="form">
+          <div class="inputWrap">
+            <label for="url">Nội dung chia sẻ</label>
+            <textarea id="url" name="url" placeholder="Dán link hoặc nguyên đoạn chia sẻ Douyin/TikTok..." autocomplete="off" required></textarea>
+          </div>
+          <button id="submitBtn" type="submit">
+            <span class="btnText">Tải ngay</span>
+            <span class="spinner" aria-hidden="true"></span>
+          </button>
+        </form>
+
+        <div id="status" class="status" role="status" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
